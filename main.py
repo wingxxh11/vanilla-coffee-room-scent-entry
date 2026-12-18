@@ -1,31 +1,28 @@
 """Write the vanilla-coffee room scent recipe.
 
-Mechanism: vanilla added last. Coffee beans are cracked once,
-not ground, and held below boiling so coffee stays round; the
-vanilla seeds are rubbed into sugar and stirred in only for the
-final minutes, so vanilla perfumes instead of cooking away.
-Room scent only, ordinary kitchen ingredients, exact quantities.
+Mechanism: frozen staged dosing. Coffee and vanilla are frozen
+together in cubes the night before, then melt-dosed into warm
+water, so both notes release at the same rate and neither
+shouts. Room scent only, ordinary kitchen ingredients, exact
+quantities, correction rule in both directions.
 """
 
 import os
 
 RECIPE = (
-    "Vanilla Added Last — room scent only, never drink or "
-    "apply.\n"
-    "Put 750 ml water, 18 g coffee beans cracked once "
-    "with a rolling pin (not ground), 25 g dark brown sugar "
-    "and 1 bay leaf in a small pan. Warm to 80-85°C, never "
-    "boiling, lid ajar 1 cm, for 12 minutes: cracked beans "
-    "release slowly, so coffee stays round, not bitter. "
-    "Split 1 vanilla pod, scrape its seeds into 5 g caster "
-    "sugar, rub with fingertips, then stir pod and vanilla "
-    "sugar in for the final 8 minutes, so vanilla perfumes "
-    "instead of cooking away. Top up with 100 ml hot water "
-    "every 20 minutes; if coffee shouts, add 100 ml water, "
-    "not more vanilla. Use within 2 hours, never leave "
-    "unattended, discard after. Scent: warm café wood and "
-    "dark sugar first, then soft vanilla cream over it — "
-    "quiet and balanced, a hotel lounge after rain."
+    "Four Cubes, One Room — room scent only, never drink or apply. "
+    "Night before: stir 300 ml hot water, 30 g ground coffee and 20 "
+    "g dark brown sugar; steep 4 minutes, strain. Split 1 vanilla "
+    "pod, scrape its seeds into the warm coffee, add the pod, cool "
+    "20 minutes, freeze in a 12-cube tray at least 6 hours. Next "
+    "day put 600 ml water in a small pan at 75°C, never boiling, "
+    "lid ajar 1 cm. Drop in 4 cubes; as each melts, about every 12 "
+    "minutes, add 1 more, to 8 cubes over 45 minutes. Slow melt "
+    "doses coffee and vanilla together, so neither shouts. If scent "
+    "thins, add a cube; if coffee dominates, add 100 ml hot water, "
+    "wait 5 minutes. Never leave unattended; discard after 2 hours. "
+    "Scent: warm espresso and dark sugar first, then vanilla cream "
+    "unfolding over it — steady, balanced, a hotel lounge."
 )
 
 
