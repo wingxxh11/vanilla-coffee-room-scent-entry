@@ -4,7 +4,8 @@ Mechanism: frozen staged dosing. Coffee and vanilla are frozen
 together in cubes the night before, then melt-dosed into warm
 water, so both notes release at the same rate and neither
 shouts. Room scent only, ordinary kitchen ingredients, exact
-quantities, correction rule in both directions.
+quantities, correction rule in both directions. The recipe
+text stays under 800 characters and 800 UTF-8 bytes.
 """
 
 import os
